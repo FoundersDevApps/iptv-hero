@@ -1,0 +1,36 @@
+form{display:grid;gap:26px}
+[hidden]{display:none!important}
+.field{display:grid;gap:8px;align-content:start;min-width:0}
+.pair{display:grid;gap:26px 16px}
+@media (min-width:600px){.pair{grid-template-columns:1fr 1fr}}
+label,legend{font-weight:600;font-size:16px}
+.optional{color:#9ba0a8;font-weight:400;margin-left:4px}
+.hint,.error{margin:0;font-size:15px;line-height:1.45}
+.hint{color:#9ba0a8}
+.error{color:#ff8f85}
+
+input,select,textarea{width:100%;font:inherit;color:#fff;background:#101114;border:1px solid #3a3d45;border-radius:12px;padding:12px 14px;min-height:50px}
+textarea{resize:vertical;display:block}
+select{appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%239ba0a8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+[aria-invalid=true]{border-color:#ff8f85}
+:is(input,select,textarea,button,#done):focus-visible{outline:2px solid #fff;outline-offset:2px}
+#done:focus-visible{outline:none}
+
+.kind{border:0;margin:0;padding:0;min-width:0}
+.choices{display:grid;grid-template-columns:1fr 1fr;background:#101114;border-radius:14px}
+.kind legend{padding:0;margin-bottom:8px}
+.kind label{position:relative;display:block}
+.kind input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.kind span{display:grid;place-items:center;text-align:center;min-height:50px;padding:8px;border-radius:14px;color:#c3c7ce;border:1px solid transparent}
+.kind input:checked+span{background:#26282f;border-color:#5a5e68;color:#fff}
+.kind input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+
+button{font:inherit;font-weight:600;cursor:pointer;border-radius:14px;min-height:50px;padding:12px 24px}
+.main{background:#fff;color:#000;border:0}
+.main:hover{background:#d9dce1}
+.main:disabled{background:#6d7079;cursor:default}
+.quiet{background:none;color:#fff;border:1px solid #3a3d45;justify-self:start}
+.quiet:hover{border-color:#9ba0a8}
+.trap{position:absolute;left:-9999px}
+#done h2{margin-top:0;font-size:26px}
+#done .main{margin-top:12px}
